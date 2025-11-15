@@ -1,0 +1,17 @@
+This is a straightforward plugin I created. You need to be able to use mods to run it.
+
+To get it working, download both the livesubcount.dll and SubCountConfig.json files.
+
+Next, place both files in your plugins folder and double-click on SubCountConfig.json to edit it. Enter your Google YouTube API key there. If you’re unsure how to do this, just search "how to make a Google YouTube API key."
+
+After that, copy your API key and paste it into the API key box inside the SubCountConfig.json file. Then, search for "YouTube channel ID lookup," enter your handle or any identifier you prefer, and paste that into the YouTube channel ID box in the SubCountConfig.json file.
+
+That’s all you need to do to create a live subscriber count on your arm. There are also other settings available, such as:
+
+- Left or right hand (right hand is the default; change the left hand value to true to switch hands)
+
+- Refresh rate (measured in seconds). Be careful not to set this too low, or you might exceed the API key request limit, causing it to stop working for the day. :(
+
+
+
+

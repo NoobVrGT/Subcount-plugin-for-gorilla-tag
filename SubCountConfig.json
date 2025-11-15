@@ -1,0 +1,11 @@
+{
+   "apiKey": "YOUR_API_KEY",
+
+   "channelId": "YOUR_CHANNEL_ID",
+
+    "toggleKey": "Q",
+
+    "useLeftHand": false,
+
+  "refreshRate": 60
+}
